@@ -424,43 +424,22 @@ Monitor-Bateria-PIC16F877A/
 ├── firmware/
 │   ├── src/
 │   │   └── main.asm
-│   ├── include/
-│   │   └── parametros.inc
 │   ├── build/
-│   │   ├── firmware.hex
-│   │   └── firmware.lst
-│   └── README.md
-│
+│       └──firmware.hex  
 ├── hardware/
 │   ├── esquematicos/
 │   ├── datasheets/
 │   └── montaje/
 │
 ├── simulation/
-│   ├── proteus/
-│   └── pruebas/
-│
-├── calibration/
-│   ├── mediciones.csv
-│   ├── calculos.md
-│   └── graficas/
-│
-├── data/
-│   └── registros/
+│   └── proteus/
 │
 ├── docs/
 │   ├── guia-laboratorio/
 │   ├── material-apoyo/
 │   ├── diseno/
 │   └── evidencias/
-│
-├── tests/
-│   ├── casos-de-prueba.md
-│   └── resultados-pruebas.md
-│
-└── presentation/
-    ├── video/
-    └── sustentacion.md
+└── 
 ```
 
 ---
